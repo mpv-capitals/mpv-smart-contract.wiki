@@ -16,11 +16,6 @@ We need to store a list of assets information in the smart contract. Whenever as
 Later on, investors can use their token to redeem for asset in the list, with the same amount of token upon the asset being added. However, this redemption is subject to the approval from the redemption admin and local authorities. If the redemption is being approved, then the token will be burned from the investor's wallet, and this asset will be set to "Redeemed" status and no longer redeemable anymore. Total token supply will be decreased and the real-world asset will be assigned ownership to the investor.
 
 
-
-
-<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/Untitled-document0.png). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
 ![alt_text](https://lh4.googleusercontent.com/S_tsB0F2P_qw_0539M3IMGbBetcRndFsGgjYY4ro-MYpQx_XjSFS-d-TKX_GafUCcEOcbvTWH_zEe__aZOFldKlRBW9DF9kPSahkdtAbKjFyzE1Il2LziXmIYbB2zBp3CaSvn3KS "image_tooltip")
 
 
