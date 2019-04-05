@@ -1,1 +1,1 @@
-Welcome to the mpv-smart-contract wiki!
+- [Smart Contracts](https://github.com/mpv-capitals/mpv-smart-contract/wiki/Smart-Contracts)
